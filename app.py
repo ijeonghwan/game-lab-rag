@@ -1,4 +1,4 @@
-"""step7_skeleton.py의 게임 선택·채팅·상태·인용 UI를 실제 RAG로 확장."""
+"""Game Lab 메인 화면: 게임 선택·채팅·상태·인용 UI와 RAG 파이프라인 연결."""
 import logging
 import os
 import time

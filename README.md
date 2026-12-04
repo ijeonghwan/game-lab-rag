@@ -1,6 +1,6 @@
 # 🎮 Game Lab
 
-게임을 선택하면 Wikidata 메타데이터와 한국어 위키백과에서 근거를 찾아 답하는 Streamlit RAG 서비스입니다. 제공된 `step7_skeleton.py`의 게임 선택, 채팅, 상태 표시, 인용 UI를 실제 파이프라인으로 확장했습니다.
+게임을 선택하면 Wikidata 메타데이터와 한국어 위키백과에서 근거를 찾아 답하는 Streamlit RAG 서비스입니다. 게임 선택, 채팅, 상태 표시, 인용 UI를 하나의 파이프라인으로 구현했습니다.
 
 LLM은 GMS `https://gms.ssafy.io/gmsapi/api.openai.com/v1/responses`에 `gpt-6-luna`로 요청합니다. LangChain `use_responses_api=True`를 명시하여 검색어 추출·후보 선별·답변·가이드·조건 탐색에 동일하게 적용합니다. 텍스트와 대화 이력이 Responses의 `input`으로 전송되는지 테스트합니다. 임베딩은 별도의 `/embeddings` API를 사용합니다. [공식 Responses API 전환 문서](https://developers.openai.com/api/docs/guides/migrate-to-responses)를 참고했습니다.
 
