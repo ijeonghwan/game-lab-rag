@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.chroma/
+*.log
+.pytest_cache/
+data/wiki_cache/*
+data/pdf_cache/
+!data/wiki_cache/.gitkeep
